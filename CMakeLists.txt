@@ -1,5 +1,5 @@
 
-cmake_minimum_required (VERSION 2.9)
+cmake_minimum_required (VERSION 4.0)
 project (incavead)
 
 SET(CMAKE_BUILD_TYPE "Release")
